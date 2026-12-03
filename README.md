@@ -19,6 +19,13 @@
 </p>
 
 <p align="center">
+  <a href="YOUR_LINKEDIN_LINK"><img src="https://img.shields.io/badge/LinkedIn-FFD700?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-FFD700?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email" /></a>
+  <a href="YOUR_X_LINK"><img src="https://img.shields.io/badge/X-FFD700?style=for-the-badge&logo=x&logoColor=000000" alt="X" /></a>
+  <a href="YOUR_TELEGRAM_LINK"><img src="https://img.shields.io/badge/Telegram-FFD700?style=for-the-badge&logo=telegram&logoColor=000000" alt="Telegram" /></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake.svg" />
