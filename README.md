@@ -25,6 +25,23 @@
   <a href="YOUR_TELEGRAM_LINK"><img src="https://img.shields.io/badge/Telegram-FFD700?style=for-the-badge&logo=telegram&logoColor=000000" alt="Telegram" /></a>
 </p>
 
+<h3 align="center">Projects</h3>
+
+<p align="center">
+  <a href="https://github.com/jobbykings/DeWordle"><img src="https://raw.githubusercontent.com/jobbykings/jobbykings/main/card-dewordle.svg" width="48%" alt="DeWordle" /></a>
+  <a href="https://github.com/jobbykings/StrellerMinds-Backend"><img src="https://raw.githubusercontent.com/jobbykings/jobbykings/main/card-strellerminds-backend.svg" width="48%" alt="StrellerMinds-Backend" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jobbykings/skillnet-exams-frontend"><img src="https://raw.githubusercontent.com/jobbykings/jobbykings/main/card-skillnet-exams-frontend.svg" width="48%" alt="skillnet-exams-frontend" /></a>
+  <a href="https://github.com/jobbykings/course-completion-validator"><img src="https://raw.githubusercontent.com/jobbykings/jobbykings/main/card-course-completion-validator.svg" width="48%" alt="course-completion-validator" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jobbykings/chainVerse-backend"><img src="https://raw.githubusercontent.com/jobbykings/jobbykings/main/card-chainverse-backend.svg" width="48%" alt="chainVerse-backend" /></a>
+  <a href="https://github.com/jobbykings/StrellerMinds-SmartContracts"><img src="https://raw.githubusercontent.com/jobbykings/jobbykings/main/card-strellerminds-smartcontracts.svg" width="48%" alt="StrellerMinds-SmartContracts" /></a>
+</p>
+
 <h3 align="center">GitHub stats</h3>
 
 <p align="center">
