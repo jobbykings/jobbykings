@@ -12,6 +12,12 @@
   <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,rust,c,arduino,git&theme=dark" alt="Skills" />
 </p>
 
+<h3 align="center">About me</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=600&color=FFD700&background=000000&center=false&vCenter=false&multiline=true&repeat=false&width=600&height=170&lines=%24+whoami;Daniel+Job+Gonsum;%24+cat+role.txt;Embedded+Systems+Engineer+%26+Web3+Developer;%24+cat+status.txt;Open+to+dev+opportunities" alt="About me" />
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake-dark.svg" />
