@@ -25,6 +25,13 @@
   <a href="YOUR_TELEGRAM_LINK"><img src="https://img.shields.io/badge/Telegram-FFD700?style=for-the-badge&logo=telegram&logoColor=000000" alt="Telegram" /></a>
 </p>
 
+<h3 align="center">GitHub stats</h3>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jobbykings&show_icons=true&bg_color=000000&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&border_color=5c4a00" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jobbykings&layout=compact&bg_color=000000&title_color=FFD700&text_color=FFFFFF&border_color=5c4a00" alt="Top languages" />
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake-dark.svg" />
