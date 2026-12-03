@@ -11,3 +11,11 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,rust,c,arduino,git&theme=dark" alt="Skills" />
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/jobbykings/jobbykings/output/github-snake.svg" />
+  </picture>
+</p>
